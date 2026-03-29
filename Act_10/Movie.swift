@@ -1,0 +1,1 @@
+////  Movie.swift//  act 10////  Created by user278466 on 3/29/26.//import Foundationstruct Movie: Codable, Identifiable, Equatable {    let id: Int?    var title: String    var genre: String    var duration: Int    var rating: String    var showtime: String}
